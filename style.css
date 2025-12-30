@@ -1,0 +1,23 @@
+body {
+  text-align: center;
+  background-color: #111;
+  color: #eee;
+  font-family: Arial, sans-serif;
+}
+
+canvas {
+  background-color: #e2e1e1;
+  display: block;
+  margin: 20px auto;
+  border: 2px solid #444;
+}
+
+.subtitle {
+  font-style: italic;
+  color: #aaa;
+}
+
+.instructions {
+  font-size: 14px;
+  color: #888;
+}
